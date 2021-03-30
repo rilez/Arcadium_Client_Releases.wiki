@@ -1,4 +1,5 @@
-Download the latest client [here](https://github.com/rilez/Arcadium_Client_Releases/releases), and follow the images and instructions below.
+![](https://user-images.githubusercontent.com/6394896/112950147-89d70e00-916c-11eb-960c-f94de9e12dbc.png)
+Join the Discord, follow the #arcadium-client-releases channel, and stay up to date on the latest client updates and links to instructions [here.](https://discord.gg/Y2M2xQj33V) Download the latest client [here](https://github.com/rilez/Arcadium_Client_Releases/releases), and follow the images and instructions below.
 
 ![](https://user-images.githubusercontent.com/6394896/112943559-39f44900-9164-11eb-930e-da26951eba0a.png)
 * Click the settings cog-wheel in the top-right, or hit ESC on your keyboard, to open the settings menu.
