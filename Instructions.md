@@ -1,3 +1,5 @@
+Download the latest client [here](https://github.com/rilez/Arcadium_Client_Releases/releases), and follow the images and instructions below.
+
 ![](https://user-images.githubusercontent.com/6394896/112943559-39f44900-9164-11eb-930e-da26951eba0a.png)
 * Click the settings cog-wheel in the top-right, or hit ESC on your keyboard, to open the settings menu.
 * Set your video input 
