@@ -19,4 +19,4 @@ Join the Discord, follow the #arcadium-client-releases channel, and stay up to d
 * Click the call button to start the call
 
 ![](https://user-images.githubusercontent.com/6394896/112945272-a5d7b100-9166-11eb-9e2c-b2a1451b5d57.png)
-* You should see you video here. If not, double check your unique ID and room ID. Other Participants will appear below, and the host above. GLHF!
+* You should see your video here. If not, double check your unique ID and room ID. Other Participants will appear below, and the host above. GLHF!
