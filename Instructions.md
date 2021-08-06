@@ -5,7 +5,7 @@ Join the Discord, follow the #arcadium-client-releases channel, and stay up to d
 ![](https://user-images.githubusercontent.com/6394896/112951439-ee469d00-916d-11eb-882e-44a5387e8d10.png)
 * Extract the zip files (your version number may vary), and open Arcadium.exe.
 
-![](https://user-images.githubusercontent.com/6394896/112943559-39f44900-9164-11eb-930e-da26951eba0a.png)
+![](https://user-images.githubusercontent.com/6394896/128478938-8e95ae25-f06f-4c06-b174-9c249e8705fc.png)
 * Click the settings cog-wheel in the top-right, or hit ESC on your keyboard, to open the settings menu.
 * Set your video input 
 * Set your audio input
