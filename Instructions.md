@@ -25,8 +25,8 @@ Join the Discord, follow the #arcadium-client-releases channel, and stay up to d
 ![](https://user-images.githubusercontent.com/6394896/112944090-ef270100-9164-11eb-8b4e-5cdadd828f72.png)
 * Click the call button to start the call
 
-![](https://user-images.githubusercontent.com/6394896/112945272-a5d7b100-9166-11eb-9e2c-b2a1451b5d57.png)
-* You should see your video here. If not, double check your unique ID and room ID. Other Participants will appear below, and the host above
+![](https://user-images.githubusercontent.com/6394896/128481355-09e9f436-e56d-4fc7-8098-33576503aa60.png)
+* You should see your video in one of these four spots :)
 
 ![](https://user-images.githubusercontent.com/6394896/128480893-f6d91d86-132a-4af9-a222-d8fa19f89ddd.png)
 * The status icon should change to green and say "Connected"
